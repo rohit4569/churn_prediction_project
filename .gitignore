@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.env
+venv/
+data/
+*.csv
+# Virtual env
+venv/
+
+# Data
+data/raw/*
+data/processed/*
+
+# Outputs
+outputs/*
+models/*
+
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
